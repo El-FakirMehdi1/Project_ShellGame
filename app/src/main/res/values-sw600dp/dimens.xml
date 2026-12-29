@@ -1,0 +1,10 @@
+<resources>
+    <dimen name="marge">85dp</dimen>
+    <dimen name="hauteur_logo">340dp</dimen>
+    <dimen name="hero_tasse">150dp</dimen>
+    <dimen name="hero">208dp</dimen>
+    <dimen name="taille_titre">39sp</dimen>
+    <dimen name="hauteur_plateau">310dp</dimen>
+    <dimen name="taille_verre">142dp</dimen>
+    <dimen name="piece">64dp</dimen>
+</resources>

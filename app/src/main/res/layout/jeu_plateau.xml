@@ -1,0 +1,7 @@
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:id="@+id/plateau" android:layout_width="match_parent"
+        android:layout_height="@dimen/hauteur_plateau" android:gravity="center"
+        android:clipChildren="false" android:layout_marginTop="14dp" android:orientation="horizontal" />
+    <TextView android:id="@+id/resultat" style="@style/Texte"
+        android:accessibilityLiveRegion="polite" android:minHeight="25dp" android:textColor="#FFF0C9" android:textStyle="bold" />
+</merge>

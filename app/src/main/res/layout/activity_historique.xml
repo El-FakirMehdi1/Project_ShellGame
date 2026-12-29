@@ -1,0 +1,26 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <ImageView android:layout_width="match_parent" android:layout_height="match_parent"
+        android:contentDescription="@null" android:src="@drawable/terrasse" android:scaleType="fitXY" />
+    <ScrollView android:id="@+id/racine"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:scrollbars="none" android:fillViewport="true" android:background="@drawable/voile">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_horizontal" android:orientation="vertical"
+            android:paddingLeft="@dimen/marge" android:paddingRight="@dimen/marge"
+            android:paddingBottom="14dp" android:clipChildren="false">
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/retour" style="@style/Lien" android:text="@string/retour"
+                android:layout_gravity="start" android:drawableStart="@drawable/icone_retour" />
+            <TextView android:id="@+id/profil" style="@style/Rubrique"
+                android:layout_marginTop="18dp" />
+            <TextView android:id="@+id/titre" style="@style/Titre" android:text="@string/historique" />
+            <LinearLayout style="@style/Panneau" android:layout_marginTop="20dp">
+                <ImageView android:layout_width="48dp" android:layout_height="48dp"
+                    android:src="@drawable/icone_trophee" android:contentDescription="@null" />
+                <TextView android:id="@+id/bilan" style="@style/Texte"
+                android:textSize="18sp" android:textStyle="bold" android:textColor="#FFEBBC" android:layout_marginTop="12dp" />
+            </LinearLayout>
+            <LinearLayout style="@style/Colonne" android:id="@+id/liste" android:layout_marginTop="10dp" />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

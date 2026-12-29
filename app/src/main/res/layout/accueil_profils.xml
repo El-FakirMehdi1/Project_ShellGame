@@ -1,0 +1,42 @@
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout style="@style/Panneau" android:layout_marginTop="12dp">
+        <LinearLayout style="@style/Colonne" android:id="@+id/formulaire">
+            <TextView android:id="@+id/titre" style="@style/Titre" android:text="@string/titre"
+        android:textSize="26sp" />
+            <TextView android:id="@+id/intro" style="@style/Texte" android:text="@string/intro" />
+            <EditText android:id="@+id/nom" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:minHeight="55dp" android:layout_marginTop="18dp" android:background="@drawable/champ"
+                android:drawableStart="@drawable/icone_profil" android:drawablePadding="12dp" android:padding="14dp"
+                android:hint="@string/nom" android:inputType="textPersonName" android:autofillHints="personGivenName"
+                android:textColorHint="#ABC2DD" android:maxLength="30" android:imeOptions="actionDone" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/creer" style="@style/Bouton" android:text="@string/creer" />
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/annuler" style="@style/Lien" android:text="@string/annuler" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/selection" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:gravity="center_vertical">
+            <Spinner android:id="@+id/joueurs" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:background="@drawable/champ"
+                android:spinnerMode="dropdown" android:popupBackground="@drawable/panneau"
+                android:prompt="@string/joueurs" />
+            <ImageButton android:id="@+id/nouveau" android:layout_width="50dp" android:layout_height="50dp"
+                android:contentDescription="@string/nouveau" android:layout_marginStart="10dp"
+                android:background="@drawable/secondaire" android:src="@drawable/icone_plus" />
+        </LinearLayout>
+        <LinearLayout style="@style/Colonne" android:id="@+id/progression">
+            <TextView android:id="@+id/niveau_actuel" style="@style/Rubrique"
+        android:layout_marginTop="18dp" />
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp">
+                <View android:layout_width="match_parent" android:layout_height="2dp"
+                    android:layout_marginLeft="28dp" android:layout_marginRight="28dp"
+                    android:layout_gravity="center" android:background="#536789" />
+                <LinearLayout android:id="@+id/niveaux" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:orientation="horizontal" />
+            </FrameLayout>
+            <TextView android:id="@+id/config" style="@style/Texte"
+        android:textSize="14sp" android:layout_marginTop="12dp" />
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/jouer" style="@style/Bouton" android:text="@string/jouer" />
+    </LinearLayout>
+    <androidx.appcompat.widget.AppCompatButton android:id="@+id/historique" style="@style/Lien" android:text="@string/historique"
+        android:drawableStart="@drawable/icone_historique" />
+</merge>

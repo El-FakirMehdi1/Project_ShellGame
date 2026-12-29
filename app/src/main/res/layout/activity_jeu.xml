@@ -1,0 +1,20 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <ImageView android:layout_width="match_parent" android:layout_height="match_parent"
+        android:contentDescription="@null" android:src="@drawable/terrasse" android:scaleType="fitXY" />
+    <ScrollView android:id="@+id/racine"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:scrollbars="none" android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_horizontal" android:orientation="vertical"
+            android:paddingLeft="@dimen/marge" android:paddingRight="@dimen/marge"
+            android:paddingBottom="14dp" android:clipChildren="false">
+            <Space style="@style/Espace" />
+            <include layout="@layout/jeu_consignes" />
+            <Space style="@style/Espace" />
+            <include layout="@layout/jeu_plateau" />
+            <Space style="@style/Espace" />
+            <include layout="@layout/jeu_commandes" />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

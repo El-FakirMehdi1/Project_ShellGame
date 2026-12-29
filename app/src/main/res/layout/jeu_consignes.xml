@@ -1,0 +1,14 @@
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@+id/profil" style="@style/Rubrique"
+        android:layout_width="wrap_content" android:background="@drawable/medaillon" android:padding="12dp" android:maxLines="1" android:ellipsize="end" />
+    <ImageView android:id="@+id/embleme" android:layout_width="54dp" android:layout_height="54dp"
+        android:layout_marginTop="10dp" android:contentDescription="@null" android:visibility="gone"
+        android:padding="10dp" android:background="@drawable/medaillon" />
+    <TextView android:id="@+id/consigne" style="@style/Titre"
+        android:accessibilityLiveRegion="polite" android:layout_marginTop="12dp" />
+    <TextView android:id="@+id/info" style="@style/Texte"
+        android:layout_width="wrap_content" android:padding="7dp" android:background="@drawable/champ" android:textColor="#FFFFFF" android:shadowColor="#000621" android:shadowRadius="9" />
+    <ProgressBar android:id="@+id/avance" style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="158dp" android:layout_height="6dp" android:layout_marginTop="6dp"
+        android:progressBackgroundTint="#675597BF" android:progressTint="#FFDA76" />
+</merge>

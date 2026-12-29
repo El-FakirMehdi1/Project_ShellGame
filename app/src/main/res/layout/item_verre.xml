@@ -1,0 +1,19 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent"
+    android:clipChildren="false" android:focusable="true" android:clickable="true">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="@dimen/taille_verre"
+        android:layout_gravity="center" android:clipChildren="false">
+        <View android:layout_width="@dimen/taille_verre" android:layout_height="18dp"
+            android:layout_gravity="bottom|center_horizontal" android:translationY="9dp" android:background="@drawable/ombre" />
+        <ImageView android:id="@+id/piece" android:layout_width="@dimen/piece" android:layout_height="@dimen/piece"
+            android:layout_gravity="bottom|center_horizontal" android:translationY="12dp" android:src="@drawable/piece"
+            android:background="@drawable/halo" android:contentDescription="@string/piece" android:visibility="invisible" />
+        <ImageView android:id="@+id/verre" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_gravity="bottom" android:paddingLeft="3dp" android:paddingRight="3dp"
+            android:adjustViewBounds="true" android:maxHeight="@dimen/taille_verre"
+            android:src="@drawable/verre_royal" android:importantForAccessibility="no" />
+    </FrameLayout>
+    <TextView android:id="@+id/repere" android:layout_width="32dp" android:layout_height="32dp"
+        android:layout_gravity="bottom|center_horizontal" android:gravity="center" android:textStyle="bold"
+        android:background="@drawable/medaillon" android:visibility="invisible" android:textColor="#FFF1C0" />
+</FrameLayout>

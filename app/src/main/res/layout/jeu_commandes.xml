@@ -1,0 +1,5 @@
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatButton android:id="@+id/rejouer" style="@style/Bouton" android:text="@string/rejouer" />
+    <androidx.appcompat.widget.AppCompatButton android:id="@+id/quitter" style="@style/Lien" android:text="@string/abandon"
+        android:drawableStart="@drawable/icone_retour" />
+</merge>

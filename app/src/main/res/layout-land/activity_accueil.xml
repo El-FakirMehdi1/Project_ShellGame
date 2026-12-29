@@ -1,0 +1,25 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <ImageView android:layout_width="match_parent" android:layout_height="match_parent"
+        android:contentDescription="@null" android:src="@drawable/terrasse" android:scaleType="fitXY" />
+    <ScrollView android:id="@+id/racine"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:scrollbars="none" android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:orientation="horizontal"
+            android:paddingLeft="@dimen/marge" android:paddingRight="@dimen/marge"
+            android:paddingBottom="4dp" android:clipChildren="false">
+            <LinearLayout style="@style/Colonne" android:layout_width="0dp"
+                android:layout_weight="5" android:padding="12dp" >
+                <include layout="@layout/accueil_signature" />
+                <Space android:layout_width="1dp" android:layout_height="28dp" />
+                <include layout="@layout/accueil_illustration" />
+            </LinearLayout>
+            <LinearLayout style="@style/Colonne" android:layout_width="0dp"
+                android:layout_marginStart="14dp" android:layout_weight="5"
+                android:clipChildren="false" android:paddingTop="0dp">
+                <include layout="@layout/accueil_profils" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>
